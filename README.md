@@ -12,7 +12,6 @@
 [Démo en ligne](https://samah-boudallaa.github.io/AureFlow/) · [Signaler un problème](../../issues) · [Proposer une idée](../../issues/new)
 
 </div>
-
 ---
 
 ## Présentation
